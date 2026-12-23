@@ -4,7 +4,7 @@
 
 关注智能感知、计算机视觉，以及人工智能在信息检索与分析中的应用。
 
-[国网刷题](https://3bpm.github.io/)
+[国网刷题](https://3bpm.github.io/国网.html)
 
 [中国软件研究院面试冲刺背诵手册](https://3bpm.github.io/中国软件研究院_面试冲刺背诵手册.html)
 
